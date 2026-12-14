@@ -1,0 +1,16 @@
+# Terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+*.tfplan
+
+# Crash logs
+crash.log
+
+# Sensitive variable files
+*.auto.tfvars
+*.auto.tfvars.json
